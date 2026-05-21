@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Onboarding | Smart Health Mongolia</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline-variant": "#3b494b",
+                    "on-primary-container": "#006970",
+                    "inverse-surface": "#e1e2eb",
+                    "surface-tint": "#00dbe9",
+                    "secondary-fixed-dim": "#ecb2ff",
+                    "surface-container-low": "#191c22",
+                    "on-secondary-fixed": "#320047",
+                    "surface-container-high": "#272a31",
+                    "on-secondary": "#520071",
+                    "surface": "#10131a",
+                    "primary-fixed-dim": "#00dbe9",
+                    "on-tertiary-container": "#006d3c",
+                    "secondary": "#ecb2ff",
+                    "surface-dim": "#10131a",
+                    "tertiary": "#dcffe2",
+                    "on-error": "#690005",
+                    "primary-fixed": "#7df4ff",
+                    "on-secondary-fixed-variant": "#74009f",
+                    "on-tertiary": "#00391d",
+                    "inverse-primary": "#006970",
+                    "on-surface": "#e1e2eb",
+                    "inverse-on-surface": "#2e3037",
+                    "surface-variant": "#32353c",
+                    "on-surface-variant": "#b9cacb",
+                    "on-error-container": "#ffdad6",
+                    "error-container": "#93000a",
+                    "tertiary-fixed-dim": "#00e383",
+                    "surface-container-highest": "#32353c",
+                    "primary": "#dbfcff",
+                    "tertiary-container": "#00f990",
+                    "outline": "#849495",
+                    "on-secondary-container": "#480063",
+                    "surface-bright": "#363940",
+                    "on-primary": "#00363a",
+                    "surface-container": "#1d2026",
+                    "primary-container": "#00f0ff",
+                    "on-tertiary-fixed": "#00210e",
+                    "background": "#10131a",
+                    "on-primary-fixed": "#002022",
+                    "surface-container-lowest": "#0b0e14",
+                    "tertiary-fixed": "#5bffa1",
+                    "secondary-container": "#cf5cff",
+                    "on-primary-fixed-variant": "#004f54",
+                    "on-tertiary-fixed-variant": "#00522c",
+                    "error": "#ffb4ab",
+                    "secondary-fixed": "#f8d8ff",
+                    "on-background": "#e1e2eb"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "md": "24px",
+                    "gutter": "24px",
+                    "xs": "4px",
+                    "lg": "40px",
+                    "xl": "64px",
+                    "sm": "12px",
+                    "margin": "32px",
+                    "base": "8px"
+            },
+            "fontFamily": {
+                    "body-base": ["Inter"],
+                    "data-mono": ["Space Grotesk"],
+                    "body-sm": ["Inter"],
+                    "label-caps": ["Inter"],
+                    "headline-md": ["Space Grotesk"],
+                    "display-lg": ["Space Grotesk"]
+            },
+            "fontSize": {
+                    "body-base": ["16px", {"lineHeight": "1.6", "letterSpacing": "0em", "fontWeight": "400"}],
+                    "data-mono": ["18px", {"lineHeight": "1.0", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                    "body-sm": ["14px", {"lineHeight": "1.5", "letterSpacing": "0em", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.08em", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "1.2", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(11, 14, 20, 0.4);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .neumorphic-inset {
+            box-shadow: inset 4px 4px 8px rgba(0, 0, 0, 0.5), inset -1px -1px 4px rgba(255, 255, 255, 0.05);
+        }
+        .glow-border:focus-within {
+            border-color: #00f0ff;
+            box-shadow: 0 0 15px rgba(0, 240, 255, 0.3);
+        }
+        .neon-accent-glow {
+            text-shadow: 0 0 10px rgba(0, 240, 255, 0.5);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-base min-h-screen flex flex-col items-center justify-center overflow-x-hidden selection:bg-primary-container/30">
+<!-- Top Navigation Bar (Shared Component Style) -->
+<header class="flex justify-between items-center px-8 h-16 w-full fixed top-0 z-50 bg-[#0B0E14]/40 backdrop-blur-[20px] border-b border-white/10 shadow-[0_4px_30px_rgba(0,0,0,0.5)]">
+<div class="text-xl font-bold text-[#00F0FF] uppercase tracking-wider font-['Space_Grotesk']">
+            Smart Health Mongolia
+        </div>
+<div class="flex gap-4 items-center">
+<button class="material-symbols-outlined text-slate-400 hover:text-white transition-all duration-300">language</button>
+<button class="material-symbols-outlined text-slate-400 hover:text-white transition-all duration-300">dark_mode</button>
+</div>
+</header>
+<!-- Background Decorative Elements -->
+<div class="fixed inset-0 pointer-events-none">
+<div class="absolute top-1/4 -left-20 w-96 h-96 bg-primary-container/10 rounded-full blur-[100px]"></div>
+<div class="absolute bottom-1/4 -right-20 w-96 h-96 bg-secondary-container/10 rounded-full blur-[100px]"></div>
+</div>
+<main class="w-full max-w-4xl px-margin py-xl relative z-10 mt-16">
+<!-- Progress Stepper -->
+<div class="flex justify-between items-center mb-xl max-w-2xl mx-auto">
+<div class="flex flex-col items-center gap-2 group">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary-fixed flex items-center justify-center font-bold shadow-[0_0_15px_rgba(0,240,255,0.4)]">1</div>
+<span class="font-label-caps text-label-caps text-primary-container neon-accent-glow">PROFILE<br/><span class="opacity-60 text-[10px]">ПРОФАЙЛ</span></span>
+</div>
+<div class="flex-1 h-[2px] bg-white/10 mx-4 -mt-8">
+<div class="h-full bg-primary-container w-1/2"></div>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full bg-surface-container-high border border-white/10 text-slate-400 flex items-center justify-center font-bold">2</div>
+<span class="font-label-caps text-label-caps text-slate-500">VITALS<br/><span class="opacity-60 text-[10px]">ҮЗҮҮЛЭЛТ</span></span>
+</div>
+<div class="flex-1 h-[2px] bg-white/10 mx-4 -mt-8"></div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full bg-surface-container-high border border-white/10 text-slate-400 flex items-center justify-center font-bold">3</div>
+<span class="font-label-caps text-label-caps text-slate-500">LIFESTYLE<br/><span class="opacity-60 text-[10px]">АМЬДРАЛЫН ХЭВ МАЯГ</span></span>
+</div>
+</div>
+<!-- Main Onboarding Content -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Sidebar Info -->
+<div class="lg:col-span-4 space-y-md">
+<div class="glass-panel p-md rounded-xl space-y-sm">
+<h1 class="font-headline-md text-headline-md text-primary-container">Welcome to the Future of Care</h1>
+<p class="font-body-sm text-body-sm text-slate-400">Let's personalize your health journey. This data helps our AI provide clinical-grade insights specific to your physiology.</p>
+<div class="pt-base border-t border-white/5">
+<p class="font-label-caps text-[10px] text-slate-500 uppercase tracking-widest">Mongolian Translation</p>
+<p class="font-body-sm text-[13px] text-slate-400/80 italic">Ирээдүйн эрүүл мэндийн тусламж үйлчилгээнд тавтай морил. Таны өгөгдөл AI-д тулгуурласан зөвлөгөө өгөхөд тусална.</p>
+</div>
+</div>
+<div class="relative overflow-hidden rounded-xl h-48 glass-panel group">
+<img alt="Futuristic lab environment" class="object-cover w-full h-full opacity-40 group-hover:scale-105 transition-transform duration-700" data-alt="futuristic clinical laboratory with glowing blue interfaces and sterile glass equipment in a dark high-tech medical facility" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3rg4QKZ2lM6NVuYsc7e-NJ33YHI5F46psxuP2epmIkU83JjLr4OEmY5k2CR8NkdAEez0NzIq-MMkIRttxzugbs90AukS2qQ7l9tEWRXlEmV57kKiFix5A9pcasF_V_2tJUmSObgKxVqSx0Nn4RwOZBMSXVDHCmspDA-bLSh2YMwWhAfiA-m4xPZHUUXqJ6G93RPFNwZ0xbOCbxXvJ6LeXtYFgeTz3JyxCpy5q6sfoQmNMrp9MVu7K46M9jxHNdDPvBuvJ6gqXrag"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#0B0E14] to-transparent"></div>
+<div class="absolute bottom-4 left-4">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed-dim animate-pulse"></span>
+<span class="font-label-caps text-[10px] text-white/70">SECURE ENCRYPTION ACTIVE</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Main Form Card -->
+<div class="lg:col-span-8">
+<div class="glass-panel p-lg rounded-xl shadow-[0_10px_40px_rgba(0,0,0,0.6)]">
+<form class="space-y-xl">
+<!-- Step 1 Content: Personal Details -->
+<div class="space-y-lg">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Age Field -->
+<div class="space-y-xs">
+<label class="flex justify-between items-end">
+<span class="font-label-caps text-label-caps text-white">Age / Нас</span>
+<span class="text-[10px] text-primary-container/60 font-data-mono">REQUIRED</span>
+</label>
+<div class="neumorphic-inset bg-surface-container-lowest rounded-lg glow-border transition-all border border-transparent">
+<input class="w-full bg-transparent border-none focus:ring-0 text-primary px-md py-sm font-data-mono" placeholder="25" type="number"/>
+</div>
+</div>
+<!-- Gender Field -->
+<div class="space-y-xs">
+<label class="flex justify-between items-end">
+<span class="font-label-caps text-label-caps text-white">Gender / Хүйс</span>
+</label>
+<div class="grid grid-cols-2 gap-2">
+<button class="bg-primary-container/10 border border-primary-container text-primary-container py-sm rounded-lg font-label-caps text-xs flex items-center justify-center gap-2 shadow-[0_0_10px_rgba(0,240,255,0.1)]" type="button">
+<span class="material-symbols-outlined text-sm">male</span> MALE
+                                        </button>
+<button class="bg-white/5 border border-white/10 text-slate-400 py-sm rounded-lg font-label-caps text-xs flex items-center justify-center gap-2 hover:bg-white/10 transition-all" type="button">
+<span class="material-symbols-outlined text-sm">female</span> FEMALE
+                                        </button>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Height Field -->
+<div class="space-y-xs">
+<label class="flex justify-between items-end">
+<span class="font-label-caps text-label-caps text-white">Height / Өндөр (cm)</span>
+</label>
+<div class="neumorphic-inset bg-surface-container-lowest rounded-lg glow-border transition-all border border-transparent flex items-center pr-md">
+<input class="w-full bg-transparent border-none focus:ring-0 text-primary px-md py-sm font-data-mono" placeholder="180" type="number"/>
+<span class="material-symbols-outlined text-slate-500">height</span>
+</div>
+</div>
+<!-- Weight Field -->
+<div class="space-y-xs">
+<label class="flex justify-between items-end">
+<span class="font-label-caps text-label-caps text-white">Weight / Жин (kg)</span>
+</label>
+<div class="neumorphic-inset bg-surface-container-lowest rounded-lg glow-border transition-all border border-transparent flex items-center pr-md">
+<input class="w-full bg-transparent border-none focus:ring-0 text-primary px-md py-sm font-data-mono" placeholder="75" type="number"/>
+<span class="material-symbols-outlined text-slate-500">monitor_weight</span>
+</div>
+</div>
+</div>
+<!-- BMI Preview Area (Visual Only) -->
+<div class="bg-white/5 border border-white/10 rounded-xl p-md flex items-center gap-md">
+<div class="w-16 h-16 rounded-full border-4 border-dashed border-primary-container/30 flex items-center justify-center">
+<span class="font-data-mono text-xl text-primary-container">--</span>
+</div>
+<div>
+<h4 class="font-label-caps text-label-caps text-white">Projected BMI / БЖИ</h4>
+<p class="font-body-sm text-[12px] text-slate-500">Calculation will update live as you fill in details.</p>
+</div>
+<div class="ml-auto">
+<span class="material-symbols-outlined text-primary-container/20 text-4xl">analytics</span>
+</div>
+</div>
+</div>
+<!-- Form Actions -->
+<div class="flex justify-between items-center pt-lg border-t border-white/5">
+<button class="font-label-caps text-slate-500 hover:text-white transition-colors flex items-center gap-2" type="button">
+<span class="material-symbols-outlined">arrow_back</span>
+                                EXIT / ГАРАХ
+                            </button>
+<button class="group relative px-xl py-md bg-gradient-to-r from-on-primary-container to-surface-tint rounded-lg font-label-caps text-white tracking-widest overflow-hidden transition-all active:scale-95 shadow-[0_4px_20px_rgba(0,219,233,0.4)] hover:shadow-[0_4px_30px_rgba(0,219,233,0.6)]" type="button">
+<div class="relative z-10 flex items-center gap-2">
+                                    CONTINUE / ҮРГЭЛЖЛҮҮЛЭХ
+                                    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+<div class="absolute inset-0 bg-white/20 translate-x-[-100%] group-hover:translate-x-0 transition-transform duration-500"></div>
+</button>
+</div>
+</form>
+</div>
+<!-- Secondary Support Cards (Bento Style) -->
+<div class="grid grid-cols-2 gap-gutter mt-gutter">
+<div class="glass-panel p-md rounded-xl flex items-center gap-4 hover:bg-white/5 transition-all cursor-pointer">
+<div class="w-12 h-12 rounded-lg bg-secondary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary">support_agent</span>
+</div>
+<div>
+<p class="font-label-caps text-[10px] text-white">Need Help? / Тусламж</p>
+<p class="font-body-sm text-[12px] text-slate-500">Connect with an agent</p>
+</div>
+</div>
+<div class="glass-panel p-md rounded-xl flex items-center gap-4 hover:bg-white/5 transition-all cursor-pointer">
+<div class="w-12 h-12 rounded-lg bg-tertiary-container/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary-container">verified_user</span>
+</div>
+<div>
+<p class="font-label-caps text-[10px] text-white">Data Privacy / Нууцлал</p>
+<p class="font-body-sm text-[12px] text-slate-500">GDPR Compliant</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Step 2 & 3 Hidden Structure Visualization (for context) -->
+<!-- The layout is designed to smoothly transition between these steps in a real implementation -->
+<footer class="mt-xl pb-md text-center opacity-40">
+<p class="font-label-caps text-[10px] tracking-widest text-slate-500">© 2024 SMART HEALTH MONGOLIA TECHNOLOGY GROUP</p>
+</footer>
+</body></html>
